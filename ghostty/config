@@ -24,3 +24,10 @@ macos-custom-icon = "~/.config/ghostty/ghostty-catppuccin-macchiato.icns"
 
 # Keybindings
 keybind = cmd+h=new_split:right
+
+# CJK fallback: pin Chinese ranges to PingFang SC to avoid nondeterministic fallback
+font-codepoint-map = U+4E00-U+9FFF=PingFang SC
+font-codepoint-map = U+3400-U+4DBF=PingFang SC
+font-codepoint-map = U+F900-U+FAFF=PingFang SC
+font-codepoint-map = U+3000-U+303F=PingFang SC
+font-codepoint-map = U+FF00-U+FFEF=PingFang SC
